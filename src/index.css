@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --color-surface-container-high: #272a2c;
+  --color-surface: #101415;
+  --color-on-secondary-container: #8dbee7;
+  --color-on-error-container: #ffdad6;
+  --color-tertiary: #ffb596;
+  --color-primary-fixed-dim: #a7c8ff;
+  --color-on-tertiary-fixed-variant: #713619;
+  --color-on-primary: #003061;
+  --color-primary-container: #002c59;
+  --color-on-primary-container: #7194cd;
+  --color-on-primary-fixed-variant: #1f477b;
+  --color-tertiary-fixed-dim: #ffb596;
+  --color-tertiary-fixed: #ffdbcd;
+  --color-secondary-container: #134d71;
+  --color-secondary: #9bccf6;
+  --color-on-tertiary-container: #cd805d;
+  --color-on-secondary-fixed-variant: #0e4b6e;
+  --color-primary: #a7c8ff;
+  --color-surface-bright: #363a3b;
+  --color-on-error: #690005;
+  --color-inverse-primary: #3a5f94;
+  --color-outline-variant: #43474f;
+  --color-on-secondary: #003450;
+  --color-inverse-on-surface: #2d3133;
+  --color-surface-container-highest: #323537;
+  --color-on-tertiary: #552005;
+  --color-outline: #8d909a;
+  --color-on-background: #e0e3e5;
+  --color-surface-dim: #101415;
+  --color-surface-container-low: #191c1e;
+  --color-on-primary-fixed: #001b3c;
+  --color-surface-container-lowest: #0b0f10;
+  --color-on-secondary-fixed: #001e30;
+  --color-on-surface: #e0e3e5;
+  --color-secondary-fixed: #cbe6ff;
+  --color-on-surface-variant: #c4c6d0;
+  --color-surface-tint: #a7c8ff;
+  --color-error-container: #93000a;
+  --color-primary-fixed: #d5e3ff;
+  --color-surface-variant: #323537;
+  --color-secondary-fixed-dim: #9bccf6;
+  --color-background: #101415;
+  --color-inverse-surface: #e0e3e5;
+  --color-tertiary-container: #4f1c02;
+  --color-on-tertiary-fixed: #360f00;
+  --color-surface-container: #1d2022;
+  --color-error: #ffb4ab;
+
+  --radius-full: 0.75rem;
+  --radius-xl: 0.5rem;
+  --radius-lg: 0.25rem;
+}
+
+@layer base {
+  body {
+    @apply bg-surface font-body text-on-background antialiased;
+  }
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
